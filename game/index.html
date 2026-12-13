@@ -1,13 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ember Vault — 72 Cards, 16 Monsters, One Burning Throne</title>
+<title>EMBER VAULT — Roguelike Deckbuilder</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="app"></div>
-<script type="module" src="src/main.js"></script>
+<div id="stage">
+  <div id="app" aria-live="polite"></div>
+  <div id="fx" aria-hidden="true"></div>
+</div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
 </body>
 </html>
